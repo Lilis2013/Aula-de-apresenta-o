@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Imperial+Script&family=Kumar+One+Outline&display=swap');
+
+:root{
+    /*--varcorprincipal:;
+    --varcor2:;*/
+    --varfontprincipal: 'Forum', sans-serif;
+}
+
+body{
+    background-color: rgb(238, 224, 224);
+}
+
+.titulodestaque{
+    color: purple;
+    font-family: 'Imperial Script';
+    font-size: 45px;
+}
+
+strong{
+    color: rgb(141, 66, 212)
+}
+
+.cabecalho{
+    padding: 2% 0 0 0;
+    justify-content: center; 
+    align-items: center;     
+    margin: 10%;
+    text-align: center;
+}
+
+.menu{
+    display: flex;
+    color: indigo;
+    background-color: aliceblue;
+    font-size: 20px;
+    border-radius: 25px;
+    border: 2px solid rgb(141, 66, 212);
+    /*margin: 3px;*/
+    justify-content: center; 
+    align-items: center;     
+    height: 40px;     
+    justify-content: space-around;
+}
+
+.opmenu{
+    text-decoration: none;
+    color: purple;
+    font-size: 20px;
+    align-items: center
+    ;
+}
+
+.apresentacao{
+    margin: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Forum', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.conteudoapresen{
+    width: 50%;
+}
+
+.paragrafo{
+    font-size: 20px;
+    font-family: 'Forum', sans-serif;
+}
+.imagem{
+    width: 50%;
+    transition-delay: 1.0;
+}
+
+.iconeboto{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.botao{
+    display: flex;
+    text-decoration: none;
+    font-family: 'Forum', sans-serif;
+    font-size: 17px;
+    justify-content: center;
+    color: #5734d4;
+    background-color: whitesmoke;
+    gap: 20px;
+    padding: 10px 14px;
+    display: inline-block;
+    border: 2px solid purple;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.botao:hover{
+    background-color: green;
+}
+
+.destaque{
+    font-family: "Imperial Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}    
+
+.minhasredes{
+    font-family: 'forum', sans-serif;
+    font-size: 20px;
+    font-weight: 200;
+    font-weight: bold;
+}
+
+
+
+.rodape{
+    background-color: rgb(209, 217, 243);
+    padding: 24px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(0, 89, 255);
+}
+
+@media (max-width:1200px){
+   .cabecalho{
+     padding: 10%
+   }
+   .menu{
+    justify-content: center;
+   }
+    .apresentacao{
+        flex-direction: column-reverse;
+        padding: 5%;
+    } 
+    .conteudoapresen{
+        width: auto;
+    }
+}
+
+/* PARTE DO PROJECTS.HTML*/
+.apresenproje{
+    font-family: 'Forum', sans-serif;
+    font-size: 18px;
+}
+
+.projetosscript{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.photos{
+    width: 250px;
+}
